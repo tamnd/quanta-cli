@@ -1,0 +1,10 @@
+title       = "quanta"
+baseURL     = "https://quanta-cli.tamnd.com/"
+description = "Browse Quanta Magazine science articles"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/quanta-cli"
